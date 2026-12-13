@@ -21,6 +21,7 @@ with `--load-extension=/path/to/alia` (in `~/.config/chromium-flags.conf`).
 - **Alt+L** opens the bar over any page (change it at `chrome://extensions/shortcuts`).
   The current URL is prefilled, so it doubles as an address bar.
 - **`+name [url]`** saves an alias (defaults to the current page), **`-name`** removes one.
-- `target=_blank` links from a launcher window move into a popup window (no tab strip)
-  instead of landing in a tabbed browser window.
+- `target=_blank` links and Ctrl-clicked links from any app window move into a
+  popup window (no tab strip) instead of landing in a tabbed browser window, so
+  each one becomes its own tiled pane.
 - Theme: `?bg=&fg=&accent=&muted=&surface=&font=` (colors as `%23rrggbb`) are remembered.
